@@ -7,6 +7,7 @@
 - [Sobre mí](https://leonardoramosagudelo.com/sobre-mi): Trayectoria en Clara y objetivos
 - [Negocio](https://leonardoramosagudelo.com/negocio): Clara y su enfoque de crecimiento con P&L
 - [Ideas](https://leonardoramosagudelo.com/ideas): Índice de artículos
+  - [Pagos agénticos: cuando la IA compra y paga por ti](https://leonardoramosagudelo.com/ideas/pagos-agenticos-ia-compra-y-paga): Los pagos agénticos pasan de piloto a compra real. Qué cambia, qué riesgos hay y mis 3 apuestas para 2027.
   - [El efectivo se está quedando sin carretera en Latinoamérica](https://leonardoramosagudelo.com/ideas/el-efectivo-se-esta-quedando-sin-carretera): La digitalización ya cambió cómo pagamos casetas, gasolina y estacionamientos. Esto es lo que ya ganó, lo que sigue atorado y los retos que quedan.
   - [Viajes corporativos: de la complejidad a la simplicidad](https://leonardoramosagudelo.com/ideas/viajes-corporativos-complejidad-a-simplicidad): Por qué los viajes corporativos son más complejos de lo que parecen: políticas, gastos, la industria detrás de cada viaje y lo que he aprendido.
   - [Crecer desde cero: lo que enseñan los primeros 1,000 clientes](https://leonardoramosagudelo.com/ideas/crecer-desde-cero): Cómo se construye la base de crecimiento de una fintech en tres países, y por qué los primeros clientes definen todo lo que viene.
@@ -23,6 +24,7 @@
 - [About](https://leonardoramosagudelo.com/en/about)
 - [Business](https://leonardoramosagudelo.com/en/business)
 - [Ideas](https://leonardoramosagudelo.com/en/ideas): Essay index
+  - [Agentic payments: when AI buys and pays for you](https://leonardoramosagudelo.com/en/ideas/agentic-payments-when-ai-buys-and-pays): Agentic payments are moving from pilots to real purchases. What changes, what the risks are, and my 3 bets for 2027.
   - [Cash is running out of road in Latin America](https://leonardoramosagudelo.com/en/ideas/cash-is-running-out-of-road): Digitalization has already changed how we pay tolls, gasoline and parking. What has already won, what is still stuck, and the challenges that remain.
   - [Corporate travel: from complexity to simplicity](https://leonardoramosagudelo.com/en/ideas/corporate-travel-complexity-to-simplicity): Why corporate travel is harder than it looks: policies, expenses, the industry behind every trip, and what I've learned from all sides.
   - [Growing from zero: what the first 1,000 customers teach you](https://leonardoramosagudelo.com/en/ideas/growing-from-zero): How you build the growth foundation of a fintech across three countries, and why the first customers shape everything after.

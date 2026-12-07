@@ -44,14 +44,14 @@
   </url>
   <url>
     <loc>https://leonardoramosagudelo.com/ideas</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://leonardoramosagudelo.com/ideas"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://leonardoramosagudelo.com/en/ideas"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://leonardoramosagudelo.com/ideas"/>
   </url>
   <url>
     <loc>https://leonardoramosagudelo.com/en/ideas</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://leonardoramosagudelo.com/ideas"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://leonardoramosagudelo.com/en/ideas"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://leonardoramosagudelo.com/ideas"/>
@@ -209,5 +209,19 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://leonardoramosagudelo.com/ideas/el-efectivo-se-esta-quedando-sin-carretera"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://leonardoramosagudelo.com/en/ideas/cash-is-running-out-of-road"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://leonardoramosagudelo.com/ideas/el-efectivo-se-esta-quedando-sin-carretera"/>
+  </url>
+  <url>
+    <loc>https://leonardoramosagudelo.com/ideas/pagos-agenticos-ia-compra-y-paga</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://leonardoramosagudelo.com/ideas/pagos-agenticos-ia-compra-y-paga"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://leonardoramosagudelo.com/en/ideas/agentic-payments-when-ai-buys-and-pays"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://leonardoramosagudelo.com/ideas/pagos-agenticos-ia-compra-y-paga"/>
+  </url>
+  <url>
+    <loc>https://leonardoramosagudelo.com/en/ideas/agentic-payments-when-ai-buys-and-pays</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://leonardoramosagudelo.com/ideas/pagos-agenticos-ia-compra-y-paga"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://leonardoramosagudelo.com/en/ideas/agentic-payments-when-ai-buys-and-pays"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://leonardoramosagudelo.com/ideas/pagos-agenticos-ia-compra-y-paga"/>
   </url>
 </urlset>
